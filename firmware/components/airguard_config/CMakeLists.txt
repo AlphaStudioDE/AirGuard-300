@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "airguard_config.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        airguard_safety
+        nvs_flash
+)

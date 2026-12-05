@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "SnapHeater_RevA_v0_28") (type "KiCad") (uri "${KIPRJMOD}/symbols/SnapHeater_RevA_v0_28.kicad_sym") (options "") (descr "SnapHeater RevA v0.28 ERC-aware custom schematic symbols"))
+)

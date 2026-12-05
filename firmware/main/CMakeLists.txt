@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "main.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        airguard_board
+        airguard_safety
+        airguard_config
+        airguard_buzzer
+        airguard_api
+        airguard_setup
+        esp_timer
+)

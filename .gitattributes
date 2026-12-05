@@ -1,0 +1,4 @@
+# Preserve manufacturing exports byte-for-byte, including original line endings.
+/assembly/** -text
+/hardware/** -text
+/manufacturing/** -text

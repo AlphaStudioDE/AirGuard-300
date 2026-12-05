@@ -1,0 +1,87 @@
+** Drc report for AirGuard_300_Rev1.kicad_pcb **
+** Created on 2026-07-17T07:19:07 **
+** Report includes: Errors, Warnings **
+
+** Found 23 DRC violations **
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(61.0000 mm, 38.0000 mm): Footprint R_EN
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm_NPTH' nie został znaleziony w bibliotece 'MountingHole'
+    Local override; warning
+    @(66.0000 mm, 71.5000 mm): Footprint MH3
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(78.0000 mm, 54.0000 mm): Footprint R_DIN
+[lib_footprint_mismatch]: Footprint 'LED_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'LED_SMD'
+    Local override; warning
+    @(53.0000 mm, 47.0000 mm): Footprint LED_PWR
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' nie odpowiada jego kopii w bibliotece 'RF_Module'
+    Local override; warning
+    @(80.0000 mm, 13.0000 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(72.0000 mm, 56.0000 mm): Footprint R_CS
+[lib_footprint_mismatch]: Footprint 'D_SMA' nie odpowiada jego kopii w bibliotece 'Diode_SMD'
+    Local override; warning
+    @(18.0000 mm, 54.5000 mm): Footprint D1
+[lib_footprint_mismatch]: Footprint 'SW_SPST_SKQG_WithStem' nie odpowiada jego kopii w bibliotece 'Button_Switch_SMD'
+    Local override; warning
+    @(51.0000 mm, 72.0000 mm): Footprint SW_BOOT
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm_NPTH' nie został znaleziony w bibliotece 'MountingHole'
+    Local override; warning
+    @(18.5000 mm, 5.5000 mm): Footprint MH1
+[lib_footprint_mismatch]: Footprint 'LED_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'LED_SMD'
+    Local override; warning
+    @(56.0000 mm, 58.0000 mm): Footprint LED_FAULT
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(102.0000 mm, 60.0000 mm): Footprint R_PMS_RST
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' nie odpowiada jego kopii w bibliotece 'Connector_USB'
+    Local override; warning
+    @(103.8500 mm, 30.0000 mm): Footprint J_USB
+[lib_footprint_mismatch]: Footprint 'JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical' nie odpowiada jego kopii w bibliotece 'Connector_JST'
+    Local override; warning
+    @(34.0000 mm, 49.0000 mm): Footprint J10
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(102.0000 mm, 48.0000 mm): Footprint R_PMS_RX
+[lib_footprint_mismatch]: Footprint 'C_0402_1005Metric' nie odpowiada jego kopii w bibliotece 'Capacitor_SMD'
+    Local override; warning
+    @(60.7000 mm, 43.2000 mm): Footprint C_U4_DEC
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(102.0000 mm, 54.0000 mm): Footprint R_PMS_SET
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm_NPTH' nie został znaleziony w bibliotece 'MountingHole'
+    Local override; warning
+    @(99.8000 mm, 10.0000 mm): Footprint MH2
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(20.0000 mm, 57.0000 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(21.0000 mm, 67.0000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(84.0000 mm, 54.0000 mm): Footprint R_CLK
+[lib_footprint_mismatch]: Footprint 'SW_SPST_SKQG_WithStem' nie odpowiada jego kopii w bibliotece 'Button_Switch_SMD'
+    Local override; warning
+    @(38.0000 mm, 72.0000 mm): Footprint SW_RESET
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(50.0000 mm, 47.0000 mm): Footprint R_BOOT
+[lib_footprint_mismatch]: Footprint 'R_0603_1608Metric' nie odpowiada jego kopii w bibliotece 'Resistor_SMD'
+    Local override; warning
+    @(94.0000 mm, 34.2000 mm): Footprint R_PMS_TX
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

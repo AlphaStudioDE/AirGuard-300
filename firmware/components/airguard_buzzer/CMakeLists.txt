@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "airguard_buzzer.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        airguard_board
+        airguard_safety
+        freertos
+)

@@ -1,0 +1,22 @@
+Ref(s),Part / value,KiCad footprint target,Lock status,Why / action before PCB order
+U1,ESP32-S3-WROOM-1-N8,RF_Module:ESP32-S3-WROOM-1,LOCKED-CANDIDATE,Use official KiCad footprint only after confirming module variant WROOM-1 not WROOM-1U; antenna keepout/no copper required.
+J_USB,HRO TYPE-C-31-M-12,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,MUST_VERIFY_PHYSICAL,"Buy exact HRO TYPE-C-31-M-12 or replace footprint. Verify shell tabs, peg positions, pad pitch and board edge offset."
+U2,AP63205WU-7,Package_TO_SOT_SMD:SOT-23-6,LOCKED-CANDIDATE,TSOT26/SOT-23-6 footprint candidate; verify body/pin pitch against AP63205WU package drawing; buck layout must follow datasheet.
+U3,AP63203WU-7,Package_TO_SOT_SMD:SOT-23-6,LOCKED-CANDIDATE,Same family/package as U2; verify package code WU and land pattern.
+U4,TCA9555PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,LOCKED-CANDIDATE,PWR = TSSOP-24 4.4mm body; verify orientation pin 1 and exposed/no exposed pad.
+"J1,J2,J3,J14",KF301 / terminal block 5.08mm,TerminalBlock:TerminalBlock_1x02_P5.08mm,MUST_VERIFY_PHYSICAL,"Ali terminal blocks vary; verify pin pitch 5.08mm, hole dia, body clearance, wire entry direction."
+"J4,J5,J6,J7,J8,J9,J10,J12,J13",JST-XH vertical 2.50mm,Connector_JST:JST_XH_BxB-XH-A_1xNN_P2.50mm_Vertical,MUST_VERIFY_PHYSICAL,"JST-XH is 2.50mm not 2.54mm. Verify exact pin count, latch direction, height and mating cable housings."
+"Q1,Q2,Q3",AO3400A / 2N7002 class N-MOS,Package_TO_SOT_SMD:SOT-23,LOCKED-CANDIDATE,Pinout must match chosen MOSFET: G/S/D mapping. AO3400A and 2N7002 may differ by library symbol.
+"L_U2,L_U3","Buck inductors, ~4.7uH class TBD by AP632xx datasheet",Inductor_SMD:L_5.0x5.0mm or chosen part footprint,MUST_VERIFY_PHYSICAL,Do not use generic inductor blindly. Choose current rating/saturation/DCR and footprint from exact purchased/JLC part.
+C12_BULK,470uF/25V electrolytic or polymer,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm or exact,MUST_VERIFY_PHYSICAL,"Not 0603. Verify diameter, height, polarity, lead pitch and voltage."
+C5_BULK,220uF/10V electrolytic/polymer,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm or exact,MUST_VERIFY_PHYSICAL,Not 0603. Verify voltage margin and physical size.
+C33_BULK,47-100uF/6.3V low ESR,Capacitor_SMD:C_1206_3216Metric or chosen,LOCKED-CANDIDATE,1206/1210 recommended candidate; verify capacitance derating at 3.3V.
+C_DISP_BULK,100uF/10V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm or exact,MUST_VERIFY_PHYSICAL,Not 0603. Needs physical bulk near display connector.
+"R*, small C*",0603/0805 passives,Resistor_SMD:R_0603_1608Metric / Capacitor_SMD:C_0603_1608Metric,LOCKED-CANDIDATE,Use 0603 only if assembly house supports; 0805 is easier for DIY rework.
+D1,Flyback diode SS14/1N4007,Diode_SMD:D_SMA or Diode_THT:D_DO-41_SOD81_P10.16mm,MUST_CHOOSE,Pick SMD SS14 or THT 1N4007 and align schematic/PCB/BOM.
+D_USB,USB ESD array,Package_TO_SOT_SMD:SOT-23-6 or exact,MUST_VERIFY_PHYSICAL,Footprint depends on chosen ESD part. Must be close to USB connector.
+D_Z_CLAMP,BAT54S/ESD clamp,Package_TO_SOT_SMD:SOT-23,LOCKED-CANDIDATE,Optional; verify pinout of dual diode clamp.
+"SW_BOOT,SW_RESET",Tact switch,Button_Switch_SMD:SW_SPST_TL3342 or chosen,MUST_VERIFY_PHYSICAL,Choose exact button height and footprint.
+BUZ1,5V active buzzer,Buzzer_Beeper: buzzer exact,MUST_VERIFY_PHYSICAL,Footprint varies widely; choose before PCB.
+LEDs,LED indicator,LED_SMD:LED_0603_1608Metric,LOCKED-CANDIDATE,0603/0805 depending assembly/rework preference.
+Mounting holes,M3 holes/standoffs,MountingHole:MountingHole_3.2mm_M3,LOCKED-CANDIDATE,Confirm enclosure mounting geometry before fabrication.

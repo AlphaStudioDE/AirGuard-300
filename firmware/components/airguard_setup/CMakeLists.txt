@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "airguard_setup.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        airguard_api
+        airguard_config
+        esp_event
+        esp_http_server
+        esp_netif
+        esp_wifi
+        lwip
+)
