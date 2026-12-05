@@ -20,4 +20,4 @@ The first five Rev. 1 controller boards have arrived. The complete heater has no
 - [Mating plugs](docs/CONNECTOR_MATING_CHECKLIST_v0_77.md), [fixed pin map](firmware/docs/BOARD_PIN_MAP.md), [silkscreen aliases](docs/Silkscreen_alias_map.md) and [first assembly sequence](firmware/docs/FIRST_ASSEMBLY_SEQUENCE.md). Read the Rev. 1 adapter notes before connecting external modules.
 - [Firmware sources](firmware/) and [implementation status](firmware/README.md): development firmware for the ESP32-S3, not a release for operating a heater. To compile, open an ESP-IDF 5.3.5 environment, change to `firmware/` and run `idf.py build`. No board connection is needed to build.
 
-Hardware design and fabrication files: [CERN-OHL-S-2.0](hardware/LICENSE). Firmware: [Apache-2.0](firmware/LICENSE), with its [attribution notice](firmware/NOTICE).
+AirGuard 300 hardware design, assembly and fabrication files: [CERN-OHL-P-2.0](hardware/LICENSE) (permissive). Original hardware design by Damian Borkowski. Firmware: [Apache-2.0](firmware/LICENSE), with its [attribution notice](firmware/NOTICE).
